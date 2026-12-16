@@ -67,4 +67,4 @@ Place your resume PDF inside the `public` folder as:
 - LeetCode: https://leetcode.com/u/bhanusruthi/
 
 **Website link**
-- my-portfolio-bhanu-sruthi.vercel.app
+- [my-portfolio-bhanu-sruthi.vercel.app](https://my-portfolio-bhanu-sruthi.vercel.app/)
