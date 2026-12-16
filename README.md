@@ -65,3 +65,6 @@ Place your resume PDF inside the `public` folder as:
 - GitHub: https://github.com/bhanusruthi-k
 - LinkedIn: https://www.linkedin.com/in/karadi-bhanu-sruthi-a22888321
 - LeetCode: https://leetcode.com/u/bhanusruthi/
+
+**Website link**
+- my-portfolio-bhanu-sruthi.vercel.app
